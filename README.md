@@ -37,6 +37,13 @@ Bridging security, sustainability, and creativity to make a real difference thro
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
+
+**Hacker girly**
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Active%20Practitioner-red)
+![OSINT](https://img.shields.io/badge/OSINT-Investigator-lightgrey)
+![Digital Forensics](https://img.shields.io/badge/Digital%20Forensics-Analyst-purple)
+![Climate](https://img.shields.io/badge/Climate%20Action-Youth%20Leader-brightgreen)
+
 **Operating Systems & Environments:**  
 Ubuntu | Parrot OS | Kali Linux | Windows | Termux Cyber Environment
 
@@ -48,6 +55,28 @@ Ubuntu | Parrot OS | Kali Linux | Windows | Termux Cyber Environment
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Minionz731&layout=compact&theme=radical)  
 
 ---
+
+## 🔐 Featured Cybersecurity Projects  
+
+### **1. Penetration Testing: Two-Machine Compromise**
+- Identified and exploited multiple attack vectors  
+- Gained authenticated access  
+- Delivered full vulnerability breakdown + mitigation  
+
+### **2. Python File Encryption & Decryption Tool**
+- Built from scratch using `cryptography`  
+- CLI-based secure file workflow  
+- AES-256 encryption  
+
+### **3. OSINT & Cryptography Investigation**
+- Investigated a Facebook post using open-source methods  
+- Applied steganography + cryptographic analysis  
+- Produced a threat intelligence summary  
+
+### **4. Digital Forensics & Network Traffic Analysis**
+- Ran forensic imaging and evidence logging  
+- Analyzed suspicious PCAP traffic  
+- Identified indicators of compromise 
 
 ## 🌐 Connect with Me
 
